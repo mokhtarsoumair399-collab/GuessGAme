@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Guess the Number",
+    "slug": "guess-game",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#f3effc"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#f3effc"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
